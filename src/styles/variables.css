@@ -1,0 +1,21 @@
+:root {
+  --gp-bg:         #f8f9fb;
+  --gp-surface:    #ffffff;
+  --gp-elevated:   #f1f3f5;
+  --gp-hover:      #e9ecef;
+  --gp-accent:     #0d9668;
+  --gp-accent-lt:  #10b981;
+  --gp-danger:     #dc3545;
+  --gp-text:       #1e293b;
+  --gp-text-sec:   #475569;
+  --gp-text-muted: #94a3b8;
+  --gp-border:     #dee2e6;
+  --gp-radius:     0.5rem;
+  --gp-font:       'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--gp-font);
+  background: var(--gp-bg);
+  color: var(--gp-text);
+}
